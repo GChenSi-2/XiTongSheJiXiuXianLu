@@ -37,7 +37,7 @@
       "lastModel": "opus",
       "modelEnvironmentType": "opus",
       "titleModelEnvironmentType": "",
-      "environmentVariables": "",
+      "environmentVariables": "/config/.local/bin/claude",
       "environmentHash": "runtime-input:v1:9c9a3eff0a345c8c57c03abd11aa0f76db51e1dd735426cadaf451a626086f65",
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
@@ -45,6 +45,8 @@
       "promptSuggestions": false,
       "discoveredOutputStyles": [
         "default",
+        "Proactive",
+        "Concise",
         "Explanatory",
         "Learning"
       ],
@@ -57,21 +59,10 @@
       ],
       "selectedModels": [
         {
-          "value": "sonnet[1m]",
-          "label": "Sonnet (1M context)",
-          "description": "Sonnet 4.6 for long sessions · $3/$15 per Mtok",
-          "reasoningMetadataResolved": true,
-          "supportedEffortLevels": [
-            "low",
-            "medium",
-            "high",
-            "max"
-          ]
-        },
-        {
-          "value": "opus[1m]",
-          "label": "Opus (1M context)",
-          "description": "Opus 4.7 with 1M context · Most capable for complex work · $5/$25 per Mtok",
+          "value": "fable",
+          "label": "Fable 5.2",
+          "description": "For your toughest challenges",
+          "resolvedModel": "claude-fable-5-2",
           "reasoningMetadataResolved": true,
           "supportedEffortLevels": [
             "low",
@@ -83,10 +74,17 @@
         },
         {
           "value": "haiku",
-          "label": "Haiku",
-          "description": "Haiku 4.5 · Fastest for quick answers · $1/$5 per Mtok",
+          "label": "Haiku 5.5",
+          "description": "Fastest for quick answers",
+          "resolvedModel": "claude-haiku-5-5",
           "reasoningMetadataResolved": true,
-          "supportedEffortLevels": []
+          "supportedEffortLevels": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
         }
       ]
     },
@@ -105,7 +103,7 @@
       "responseStyle": "pragmatic",
       "responseVerbosity": "default",
       "reasoningSummary": "auto",
-      "environmentVariables": "",
+      "environmentVariables": "/config/.local/bin/code",
       "environmentHash": "runtime-input:v1:caafbce7c574910886e0b571849360bace55385da765694572a34a0e5cdc6160",
       "installationMethodsByHost": {
         "device-1cfa4abbcee20d9d626951b5c576df6e5226670654213c8a86a81c9b153c0a8a": "native-windows"
@@ -113,9 +111,9 @@
       "wslDistroOverridesByHost": {},
       "selectedModels": [
         {
-          "model": "gpt-6.2-sol",
-          "displayName": "GPT-6.2 Sol",
-          "description": "Fast, go-to model for coding and everyday work.",
+          "model": "gpt-6.2-astra",
+          "displayName": "GPT-6.2 Astra",
+          "description": "Previous generation model for complex coding and professional work.",
           "supportedReasoningEfforts": [
             {
               "value": "low",
@@ -155,12 +153,12 @@
             "text",
             "image"
           ],
-          "isDefault": true
+          "isDefault": false
         },
         {
-          "model": "gpt-6.2-astra",
-          "displayName": "GPT-6.2 Astra",
-          "description": "Our most capable model for complex coding and professional work.",
+          "model": "gpt-6.2-sol",
+          "displayName": "GPT-6.2 Sol",
+          "description": "Fast, go-to model for coding and everyday work.",
           "supportedReasoningEfforts": [
             {
               "value": "low",
@@ -317,8 +315,8 @@
   },
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
-    "providerId": "codex",
-    "model": "openai-codex/gpt-6.2-sol"
+    "providerId": "claude",
+    "model": "haiku"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
