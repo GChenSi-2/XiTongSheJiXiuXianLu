@@ -9,6 +9,7 @@
   "titleGenerationModel": "",
   "showTabTitlesByDefault": true,
   "chatFontScale": 100,
+  "colorBlindFriendlyColors": false,
   "excludedTags": [],
   "mediaFolder": "",
   "systemPrompt": "",
@@ -37,7 +38,7 @@
       "modelEnvironmentType": "opus",
       "titleModelEnvironmentType": "",
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:88354ccebe9712ded20f069f7c212ee457bae6921daac8524a5615b0e3d2bb86",
+      "environmentHash": "runtime-input:v1:9c9a3eff0a345c8c57c03abd11aa0f76db51e1dd735426cadaf451a626086f65",
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
       "outputStyle": null,
@@ -92,7 +93,6 @@
     "codex": {
       "enabled": true,
       "safeMode": "workspace-write",
-      "cliPath": "",
       "cliPathsByHost": {
         "device-1cfa4abbcee20d9d626951b5c576df6e5226670654213c8a86a81c9b153c0a8a": "C:\\Users\\user\\AppData\\Local\\OpenAI\\Codex\\bin\\c38161ad8494f88c\\codex.exe"
       },
@@ -102,12 +102,11 @@
         "gpt-6.2-astra",
         "gpt-6.1-terra"
       ],
-      "enableUltraEffort": false,
       "responseStyle": "pragmatic",
       "responseVerbosity": "default",
       "reasoningSummary": "auto",
       "environmentVariables": "",
-      "environmentHash": "runtime-input:v1:197595abd9d745e24689d5a438700b7ac70840cea7d031da56b13d08e625dac5",
+      "environmentHash": "runtime-input:v1:caafbce7c574910886e0b571849360bace55385da765694572a34a0e5cdc6160",
       "installationMethodsByHost": {
         "device-1cfa4abbcee20d9d626951b5c576df6e5226670654213c8a86a81c9b153c0a8a": "native-windows"
       },
@@ -267,7 +266,6 @@
     "grok": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -280,7 +278,6 @@
     "pi": {
       "installationMethodsByHost": {},
       "wslDistroOverridesByHost": {},
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -291,7 +288,6 @@
       "selectedModels": []
     },
     "antigravity": {
-      "cliPath": "",
       "cliPathsByHost": {},
       "enabled": false,
       "environmentHash": "",
@@ -340,20 +336,25 @@
     "claude": "yolo",
     "codex": "yolo"
   },
-  "enableAutoScroll": true,
+  "autoScrollMode": "prompt",
+  "enableFlavorTexts": true,
   "deferMathRenderingDuringStreaming": true,
+  "enableWidgets": true,
   "pluginRenderedFenceLanguages": [],
   "expandFileEditsByDefault": false,
   "chatViewPlacement": "right-sidebar",
   "enableZenMode": true,
   "zenModePosition": null,
+  "zenModeHistoryHeight": null,
   "enableDualPane": true,
   "dualPaneSide": "right",
   "restoreTabsOnStartup": true,
+  "allowPluginAPIActions": false,
   "skillsSynced": false,
   "sessionManagerOrganization": "list",
   "sessionManagerSort": "last-updated",
   "sessionAutoArchiveAfter": "off",
+  "sessionAutoArchiveProjectSessions": false,
   "pinnedLinkedContentPaths": [],
   "hiddenCommands": [],
   "thinkingBudget": "medium",
